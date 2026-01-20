@@ -1,4 +1,11 @@
-.venv
-__pycache__
-.git
-best_model
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
